@@ -89,6 +89,6 @@ This project is currently distributed under its designated license.
 
 ---
 
-**Developed by [exelans](https://github.com/YOUR_USERNAME)**
+**Developed by [exelans](https://github.com/exelans001)**
 
 *NEXUS Monitor — Know your system. Understand your hardware.*
